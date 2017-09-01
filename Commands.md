@@ -1,6 +1,7 @@
 # General Info
-
-
+The general info for this section is coming when I actually get something coded for the bot haha.  
+  
+  
 ## Custom Command Variables  
 Get username of person executing the command - %USER%  
 Get permission value of the person executing the command - %PERM_VALUE%  

@@ -2,7 +2,7 @@
 
 
 ## Custom Command Variables  
-Get username of person executing the command - %USER%
+Get username of person executing the command - %USER%  
 Get permission value of the person executing the command - %PERM_VALUE%
 Get rank of the person executing the command - %RANK%
 Get uptime of the bot - %UPTIME%
